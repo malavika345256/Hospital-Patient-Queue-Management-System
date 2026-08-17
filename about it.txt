@@ -1,0 +1,169 @@
+# 🏥 Hospital Patient Queue Management System
+
+## 📌 Project Overview
+
+The Hospital Patient Queue Management System is a Python-based
+command-line application designed to manage patients efficiently.
+
+The system manages regular patients using a FIFO queue and emergency
+patients using a priority queue. This project demonstrates how data
+structures can be used to solve a real-world healthcare problem.
+
+## 🎯 Objectives
+
+- Manage regular and emergency patients efficiently.
+- Maintain patients in the correct order.
+- Give priority to critical emergency cases.
+- Demonstrate the practical use of data structures.
+- Provide a simple and easy-to-use patient management system.
+
+## ✨ Features
+
+- Add regular patients
+- Add emergency patients
+- Assign priority to emergency patients
+- Serve patients based on priority
+- Display waiting patients
+- Automatically generate patient IDs
+- Simple command-line interface
+
+## 🧠 Data Structures Used
+
+### Regular Patients — Queue
+
+Regular patients are managed using Python's `deque`.
+
+It follows the FIFO principle:
+
+**First In → First Out**
+
+The patient who arrives first is served first.
+
+### Emergency Patients — Priority Queue
+
+Emergency patients are managed using Python's `heapq`.
+
+Priority levels:
+
+- **1 – Critical**
+- **2 – Serious**
+- **3 – Normal Emergency**
+
+A lower number means higher priority.
+
+For example:
+
+Patient A → Priority 3  
+Patient B → Priority 1  
+Patient C → Priority 2
+
+Serving order:
+
+**Patient B → Patient C → Patient A**
+
+## ⚙️ How the System Works
+
+1. The user selects an option from the main menu.
+2. Regular patients are added to the FIFO queue.
+3. Emergency patients are added to the priority queue.
+4. When serving a patient, emergency patients are checked first.
+5. The highest-priority emergency patient is served.
+6. If there are no emergency patients, the first regular patient
+   is served.
+7. The system can display all patients who are currently waiting.
+
+## 🛠️ Technologies Used
+
+- Python
+- `deque`
+- `heapq`
+- Queue
+- Priority Queue
+- Data Structures
+- Command Line Interface
+
+## 🖥️ Main Menu
+
+```text
+========================================
+   HOSPITAL PATIENT QUEUE MANAGEMENT
+========================================
+
+1. Add Regular Patient
+2. Add Emergency Patient
+3. Serve Patient
+4. Display Waiting Patients
+5. Exit
+
+Enter your choice:
+💡 Example
+
+Suppose the hospital has:
+
+Regular Patient A
+
+Emergency Patient B - Priority 1
+
+Emergency Patient C - Priority 2
+
+The system will serve:
+
+1. Emergency Patient B
+2. Emergency Patient C
+3. Regular Patient A
+
+This ensures that critical patients receive immediate priority.
+
+▶️ How to Run
+
+Make sure Python 3.x is installed.
+
+Run the program using:
+
+python main.py
+📚 Learning Outcomes
+
+Through this project, I learned:
+
+How Queue data structures work.
+How to implement FIFO using deque.
+How Priority Queues work using heapq.
+How to manage patient information using Python dictionaries.
+How to apply data structures to a real-world problem.
+How to build and document a Python application.
+🔮 Future Enhancements
+
+The project can be further improved by adding:
+
+Database integration
+Doctor assignment
+Appointment scheduling
+Patient search
+Patient history
+Login and authentication
+Graphical User Interface
+Web-based dashboard
+Patient statistics and reports
+👩‍💻 Developer
+
+Kavi Varshini
+
+BCA – Artificial Intelligence & Machine Learning
+
+📜 Project Details
+
+Project Type: Academic Mini Project
+Domain: Healthcare / Data Structures
+Programming Language: Python
+
+
+### What you upload now
+
+On GitHub:
+
+**Add file → Create new file**
+
+File name:
+
+```text
+README.md
